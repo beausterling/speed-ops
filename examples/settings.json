@@ -1,0 +1,11 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          { "type": "command", "command": "node ~/.speed-ops/stop-guard.mjs", "timeout": 15 }
+        ]
+      }
+    ]
+  }
+}
